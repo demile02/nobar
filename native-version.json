@@ -1,0 +1,13 @@
+{
+  "versionName": "1.0.49-native",
+  "versionCode": 49,
+  "url": "/nobar-native-49.apk",
+  "sha256": "17a63013d83a57701640c4bad54000f3f957420e42de1aa7f787f5af6a42332f",
+  "size": 3203437,
+  "notes": [
+    "Avatar di top bar penuh diganti \"+N\" saat tidak muat semua",
+    "Marquee judul video kembali gaya marquee bawaan seperti versi 35-47",
+    "Jam pesan sendiri mepet sisi kanan layar seperti versi lama",
+    "Sudut lancip bubble chat pindah ke atas"
+  ]
+}
