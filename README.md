@@ -9,11 +9,11 @@ sama, di web maupun di aplikasi Android.
 
 ## Tampilan
 
-![Tampilan web nobar](assets/web-lobby.png)
+![Tampilan web nobar](assets/web-lobby.webp)
 
-![Room web nobar](assets/web-room.png)
+![Room web nobar](assets/web-room.webp)
 
-<img src="assets/native-lobby.png" alt="Lobby aplikasi native nobar" width="320"> <img src="assets/native-room.png" alt="Room aplikasi native nobar" width="320">
+<img src="assets/native-lobby.webp" alt="Lobby aplikasi native nobar" width="320"> <img src="assets/native-room.webp" alt="Room aplikasi native nobar" width="320">
 
 > Catatan: UI/UX versi web mungkin terasa belum optimal, karena pengembangan belakangan ini difokuskan ke versi native Android. Untuk pengalaman terbaik, pakai aplikasi native-nya.
 
