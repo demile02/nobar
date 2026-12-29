@@ -71,6 +71,6 @@ tampilan, tema, room terakhir) disimpan di perangkat masing-masing.
 
 ## Lisensi
 
-© 2026 nobar. Seluruh source code bersifat pribadi dan tidak dilisensikan
-untuk penggunaan ulang. Aplikasi dan rilis biner bebas dipakai dan dibagikan
-sebagaimana adanya.
+© 2026 Demile. Seluruh hak dilindungi.
+
+Aplikasi Nobar, versi web maupun Android, boleh dipakai untuk keperluan pribadi. Dilarang membongkar, mengubah, menyebar ulang, atau menerbitkan ulang aplikasi ini tanpa izin tertulis dari pemilik.
