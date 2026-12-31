@@ -58,7 +58,7 @@ diunduh langsung dari:
   otomatis
 
 APK versi terbaru juga dilampirkan langsung di repositori ini:
-`nobar-native-49.apk` (rilis 1.0.49-native, metadata di `native-version.json`).
+`nobar-native-53.apk` (rilis 1.0.53-native, metadata di `native-version.json`).
 
 Setiap rilis ditandatangani dengan kunci yang sama, jadi pembaruan bisa
 dipasang menimpa versi lama.

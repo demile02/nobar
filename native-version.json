@@ -1,13 +1,13 @@
 {
-  "versionName": "1.0.49-native",
-  "versionCode": 49,
-  "url": "/nobar-native-49.apk",
-  "sha256": "17a63013d83a57701640c4bad54000f3f957420e42de1aa7f787f5af6a42332f",
-  "size": 3203437,
+  "versionName": "1.0.53-native",
+  "versionCode": 53,
+  "url": "/nobar-native-53.apk",
+  "sha256": "3189f946719ba7371ae1372b2f22626af6f43e6505b32afc03ef70b55a938f70",
+  "size": 3219521,
   "notes": [
-    "Avatar di top bar penuh diganti \"+N\" saat tidak muat semua",
-    "Marquee judul video kembali gaya marquee bawaan seperti versi 35-47",
-    "Jam pesan sendiri mepet sisi kanan layar seperti versi lama",
-    "Sudut lancip bubble chat pindah ke atas"
+    "Marquee judul berjalan mulus tanpa celah saat teks keluar",
+    "Chat menampung pesan sampai 2000 karakter",
+    "Label varian IDLIX pakai tinggi kualitas, mis. [720]",
+    "Aturan Ingat di browser menghentikan popup berulang"
   ]
 }
